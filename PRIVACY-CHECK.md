@@ -13,7 +13,7 @@ The [Carry](https://carry.md) Chrome and Edge extension is closed source. Becaus
 2. Switch to the **Network** tab and trigger a **Save all** run.
 3. Verify every outbound request:
    - **Connected AI apps** (`chatgpt.com`, `claude.ai`, `gemini.google.com`, `grok.com`): reads your conversations using your existing signed-in browser session.
-   - **`carry.md`**: fetches one small signed compatibility file (`fix.json`) and, if enabled, sends anonymous usage counts (never chat text, titles, or file contents — switch off **"Share usage and link carry.md visits"** in Carry's Settings).
+   - **`carry.md`**: fetches one small signed compatibility file (`fix.json`) and, if enabled, sends anonymous usage counts (never chat text, titles, or file contents; switch off **"Share usage and link carry.md visits"** in Carry's Settings).
    - **`api.polar.sh`**: only when activating or checking a paid license key.
    - **Zero** chat text, prompts, replies, or attachments are ever sent to Carry's servers.
 

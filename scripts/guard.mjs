@@ -48,7 +48,7 @@ for (const file of files) {
 }
 
 if (failures.length > 0) {
-  console.error('PUBLIC REPO GUARD FAILED — refusing to proceed:\n' + failures.map(f => `  - ${f}`).join('\n'));
+  console.error('PUBLIC REPO GUARD FAILED. Refusing to proceed:\n' + failures.map(f => `  - ${f}`).join('\n'));
   process.exit(1);
 }
 

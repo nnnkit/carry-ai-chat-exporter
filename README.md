@@ -1,8 +1,8 @@
-# Carry — AI Chat Exporter & Official Export-to-Markdown CLI (ChatGPT, Claude, Gemini, Grok)
+# Carry: AI Chat Exporter & Official Export-to-Markdown CLI (ChatGPT, Claude, Gemini, Grok)
 
 **[Carry](https://carry.md)** is a Chrome and Edge extension that automatically backs up your **ChatGPT, Claude, Gemini and Grok** conversations, projects and uploaded files as plain Markdown notes to a local folder on your computer or Obsidian vault, with built-in full-text search across all four AI apps and no cloud upload ([Chrome Web Store](https://chromewebstore.google.com/detail/carry-%E2%80%94-save-chatgpt-clau/mlligjaffhiphbpkjejefoibcclbdfll) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/dglmobflhoicddpbkekkfjgmjfaedelo) · 14-day free trial, $79 one-time personal license).
 
-This repository contains Carry's free, open-source (MIT) offline CLI for converting manual official exports from **ChatGPT**, **Claude**, **Grok**, and **Gemini (Google Takeout)** into **Obsidian Markdown**, **plain Markdown** (for Notion, VS Code, Logseq, GitHub), **printable HTML (for PDF)**, or **TXT** — plus Carry's public [Markdown Format Spec](./FORMAT.md) and [Privacy Verification Guide](./PRIVACY-CHECK.md).
+This repository contains Carry's free, open-source (MIT) offline CLI for converting manual official exports from **ChatGPT**, **Claude**, **Grok**, and **Gemini (Google Takeout)** into **Obsidian Markdown**, **plain Markdown** (for Notion, VS Code, Logseq, GitHub), **printable HTML (for PDF)**, or **TXT**. It also includes Carry's public [Markdown Format Spec](./FORMAT.md) and [Privacy Verification Guide](./PRIVACY-CHECK.md).
 
 ---
 
@@ -81,9 +81,9 @@ This CLI runs completely offline on your computer. The [Carry](https://carry.md/
 
 ## Format Spec, Sample Vault & Tests
 
-- **[FORMAT.md](./FORMAT.md)** — Carry's Markdown/Obsidian frontmatter spec (`aliases`, bare local ISO timestamps, `## Your notes` edit-protection divider).
-- **[PRIVACY-CHECK.md](./PRIVACY-CHECK.md)** — 60-second DevTools Network verification checklist.
-- **[examples/vault/](./examples/vault/)** — Sample ChatGPT and Claude notes.
+- **[FORMAT.md](./FORMAT.md):** Carry's Markdown/Obsidian frontmatter spec (`aliases`, bare local ISO timestamps, `## Your notes` edit-protection divider).
+- **[PRIVACY-CHECK.md](./PRIVACY-CHECK.md):** 60-second DevTools Network verification checklist.
+- **[examples/vault/](./examples/vault/):** Sample ChatGPT and Claude notes.
 
 ```bash
 npm test
