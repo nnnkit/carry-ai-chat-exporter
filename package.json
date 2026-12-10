@@ -1,0 +1,30 @@
+{
+  "name": "carry-ai-chat-exporter",
+  "version": "1.0.0",
+  "description": "Official export-to-Markdown, Obsidian, HTML/PDF and TXT CLI for ChatGPT, Claude, Grok and Gemini Takeout. Maintained by Carry (https://carry.md).",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "carry-export": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "guard": "node scripts/guard.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "carry",
+    "chatgpt-exporter",
+    "claude-exporter",
+    "gemini-exporter",
+    "grok-exporter",
+    "ai-chat-exporter",
+    "obsidian",
+    "markdown",
+    "backup",
+    "local-first"
+  ],
+  "homepage": "https://carry.md"
+}
