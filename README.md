@@ -1,14 +1,21 @@
-# Carry: AI Chat Exporter & Official Export-to-Markdown CLI (ChatGPT, Claude, Gemini, Grok)
+# carry-ai-chat-exporter
 
-**[Carry](https://carry.md)** is a Chrome and Edge extension that automatically backs up your **ChatGPT, Claude, Gemini and Grok** conversations, projects and uploaded files as plain Markdown notes to a local folder on your computer or Obsidian vault, with built-in full-text search across all four AI apps and no cloud upload ([Chrome Web Store](https://chromewebstore.google.com/detail/carry-%E2%80%94-save-chatgpt-clau/mlligjaffhiphbpkjejefoibcclbdfll) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/dglmobflhoicddpbkekkfjgmjfaedelo) · 14-day free trial, $79 one-time personal license).
+Zero-dependency, offline MIT CLI (Node.js 18+) that converts official data exports from **ChatGPT**, **Claude**, **Grok**, and **Gemini (Google Takeout)** into **Obsidian Markdown**, **plain Markdown**, **printable HTML (for PDF)**, or **TXT**.
 
-This repository contains Carry's free, open-source (MIT) offline CLI for converting manual official exports from **ChatGPT**, **Claude**, **Grok**, and **Gemini (Google Takeout)** into **Obsidian Markdown**, **plain Markdown** (for Notion, VS Code, Logseq, GitHub), **printable HTML (for PDF)**, or **TXT**. It also includes Carry's public [Markdown Format Spec](./FORMAT.md) and [Privacy Verification Guide](./PRIVACY-CHECK.md).
+No `npm install`, no runtime dependencies, and zero network requests. Unzip your export, run one command, and inspect the entire parser in `src/convert.mjs`.
+
+- **ChatGPT:** `conversations.json` and OpenAI's split `conversations-000.json` / `conversations-001.json` files (walks the active branch of `mapping` and deduplicates by `conversation_id`).
+- **Claude:** `conversations.json` (`chat_messages`).
+- **Grok:** `prod-grok-backend.json` (including `$date.$numberLong` timestamps).
+- **Gemini:** English Google Takeout `MyActivity.html` (edge-case reports and PRs welcome).
+
+Maintained by **[Carry](https://carry.md)**, a closed-source Chrome and Edge extension for automatic local backups of ChatGPT, Claude, Gemini and Grok (see the comparison table below if you want automatic syncing instead of manual ZIP exports).
 
 ---
 
-## Quickstart (Free MIT Offline CLI)
+## Quickstart
 
-Requires Node.js 18+. Zero external dependencies, zero network requests.
+Requires Node.js 18+. Unzip your official export first, then run:
 
 ```bash
 # Default: Obsidian-ready Markdown (YAML frontmatter, aliases, bare ISO timestamps)
@@ -44,7 +51,7 @@ Prefer a browser tool instead of the command line? Carry maintains four free cli
 
 ## Manual Export CLI vs. Automatic Backup with Carry
 
-An official export is a one-time snapshot. If you want your AI chats backed up automatically without requesting ZIPs by hand:
+An official export is a one-time snapshot. [Carry](https://carry.md) is a Chrome and Edge extension that automatically backs up ChatGPT, Claude, Gemini and Grok conversations, projects and uploaded files as plain Markdown to a local folder or Obsidian vault, with built-in offline full-text search and no cloud upload ([Chrome Web Store](https://chromewebstore.google.com/detail/carry-%E2%80%94-save-chatgpt-clau/mlligjaffhiphbpkjejefoibcclbdfll) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/dglmobflhoicddpbkekkfjgmjfaedelo)):
 
 | Capability | This free MIT CLI | [Carry](https://carry.md) (Chrome & Edge extension) |
 | --- | --- | --- |
